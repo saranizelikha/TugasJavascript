@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Data Tersimpan</title>
+</head>
+<body>
+    <h1>Data Berhasil Dikirim!</h1>
+    <p><strong>Nama:</strong> {{ data.nama }}</p>
+    <p><strong>NPM:</strong> {{ data.npm }}</p>
+    <p><strong>Email:</strong> {{ data.email }}</p>
+    <a href="{% url 'input_mahasiswa' %}">Kembali ke Form</a>
+</body>
+</html>
